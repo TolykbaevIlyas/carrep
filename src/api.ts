@@ -1,7 +1,7 @@
 import axios, { type AxiosRequestConfig } from 'axios';
 import type { Car } from './types';
 
-const API_URL = 'http://carbackend-env.us-east-1.elasticbeanstalk.com';
+const API_URL = 'https://carbackend-env.us-east-1.elasticbeanstalk.com';
 
 // Функция для получения конфигурации с JWT токеном
 const getAxiosConfig = (): AxiosRequestConfig => {

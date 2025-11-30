@@ -47,7 +47,7 @@ const Login: React.FC<LoginProps> = ({ onLogout }) => {
     
     try {
       console.log('Sending login request...');
-      const response = await axios.post('http://carbackend-env.us-east-1.elasticbeanstalk.com/login', user, {
+      const response = await axios.post('https://carbackend-env.us-east-1.elasticbeanstalk.com/login', user, {
         headers: { 
           'Content-Type': 'application/json'
         }
